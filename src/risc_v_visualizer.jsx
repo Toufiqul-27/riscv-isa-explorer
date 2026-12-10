@@ -5449,13 +5449,15 @@ const RISCVExplorer = () => {
               <div className="p-4 grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="space-y-3">
                   <div>
-                    <div
-                      className="text-[11px] uppercase tracking-widest font-semibold mb-1.5"
+                    <label
+                      htmlFor="validator-proposed-mnemonic"
+                      className="block text-[11px] uppercase tracking-widest font-semibold mb-1.5"
                       style={{ color: 'var(--riscv-text-3)' }}
                     >
                       Proposed Mnemonic <span style={{ fontWeight: 400 }}>(optional)</span>
-                    </div>
+                    </label>
                     <input
+                      id="validator-proposed-mnemonic"
                       type="text"
                       value={encoderValidatorInput.mnemonic}
                       onChange={(e) =>
@@ -5467,13 +5469,15 @@ const RISCVExplorer = () => {
                   </div>
 
                   <div>
-                    <div
-                      className="text-[11px] uppercase tracking-widest font-semibold mb-1.5"
+                    <label
+                      htmlFor="validator-encoding"
+                      className="block text-[11px] uppercase tracking-widest font-semibold mb-1.5"
                       style={{ color: 'var(--riscv-text-3)' }}
                     >
                       Encoding <span style={{ fontWeight: 400 }}>(required if no match/mask)</span>
-                    </div>
+                    </label>
                     <input
+                      id="validator-encoding"
                       type="text"
                       value={encoderValidatorInput.encoding}
                       onChange={(e) =>
