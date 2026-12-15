@@ -4,7 +4,7 @@
   "sources": {
     "udb": {
       "repo": "riscv/riscv-unified-db",
-      "commit": "f17861818f13f91712097fee0f354faaa7b47dd2",
+      "commit": "1b355fba8955bd61005f5ec9f428b8b702a4ff83",
       "branch": "main",
       "path": "spec/std/isa/ext"
     },
@@ -407,13 +407,6 @@
         },
         {
           "name": "REPORT_VA_IN_VSTVAL_ON_INSTRUCTION_PAGE_FAULT",
-          "kind": "equal",
-          "value": true,
-          "src": "udb",
-          "ref": "Shvstvala.yaml requirements … param"
-        },
-        {
-          "name": "REPORT_ENCODING_IN_VSTVAL_ON_VIRTUAL_INSTRUCTION",
           "kind": "equal",
           "value": true,
           "src": "udb",
